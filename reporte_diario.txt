@@ -1,0 +1,24 @@
+ REPORTE DIARIO EcoDelivery 
+Fecha: 2026-04-01
+
+Pedido #1: OK
+  Transporte: DRN-001
+  Peso: 2.0 kg
+  Tarifa: $20.00
+
+Pedido #2: OK
+  Transporte: BIC-001
+  Peso: 15.0 kg
+  Tarifa: $22.50
+
+Pedido #3: OK
+  Transporte: FUR-001
+  Peso: 100.0 kg
+  Tarifa: $17.00
+
+Pedido #4: ERROR - Peso excede la capacidad. Max: 5.0 kg, Actual: 5.0 kg, Intento: 10.0 kg
+
+Pedido #5: ERROR - Transporte no encontrado: INVALIDO
+
+Pedido #6: ERROR - Número invalido en: BIC-001,abc,10
+

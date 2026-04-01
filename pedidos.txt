@@ -1,0 +1,8 @@
+# Pedidos del día - EcoDelivery
+# Formato: SERIE,PESO_KG,PARAM_EXTRA
+DRN-001,2.0,200
+BIC-001,15.0,10
+FUR-001,100.0,1.5
+DRN-001,10.0,100
+INVALIDO,5.0,50
+BIC-001,abc,10
